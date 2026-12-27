@@ -1,5 +1,6 @@
 
 require("dotenv").config();
+console.log("MONGO_URI starts with:", process.env.MONGO_URI?.slice(0, 15));
 const dns = require("dns");
 
 dns.setServers(["8.8.8.8", "8.8.4.4"]);
